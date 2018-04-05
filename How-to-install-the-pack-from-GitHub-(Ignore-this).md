@@ -1,3 +1,11 @@
+# This doesn't work. Ignore this. The problem is the format of the .ZIP you download from GitHub. Use the Curse page once that's available!
+
+Just keeping this here for archive purposes. It will be deleted later.
+
+
+***
+
+
 ### Step 1:
 Download the .ZIP file from the Master branch.
 
